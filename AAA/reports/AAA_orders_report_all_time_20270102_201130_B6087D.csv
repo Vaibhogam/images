@@ -1,0 +1,2 @@
+﻿Order ID,Invoice No,Order Date,Order Status,Payment Status,Payment Method,Card Type,Card Last 4,Buyer Name,Buyer Phone,Buyer Email,Shipping Address,Line Items Count,Product ID,Item Name,Item SKU,Item Variations,Item Quantity,Item Original Price,Item Unit Price,Item Discount,Item Line Total,Item Promo ID,Order Subtotal,Order Campaign Discount,Order Tax Amount,Order Total,Order Applied Promo IDs
+ORD-00001,INV-00001,2027-01-02 05:45:33,Delivered,Paid,UPI,,,vikram,9080133317,vikram@gmail.com,Vikram,1,,Cat 6 cable 35 meters,,,1,,1000.00,,1000.00,,,0.00,0.00,1000.00,
